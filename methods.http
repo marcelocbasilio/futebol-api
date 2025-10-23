@@ -1,0 +1,9 @@
+GET http://localhost:5072 HTTP/1.1
+
+###
+GET http://localhost:5072/users HTTP/1.1
+
+###
+POST http://localhost:5072/users?name=Gustavo HTTP/1.1
+
+###
