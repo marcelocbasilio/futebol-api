@@ -1,0 +1,102 @@
+# .gitignore para projeto .NET Core / VS Code (ajustado)
+
+# Build outputs
+/bin/
+/obj/
+**/bin/
+**/obj/
+
+# Visual Studio and user files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.opendb
+
+# Rider / IntelliJ
+.idea/
+
+# VS Code (mantém arquivos de configuração que devem ser versionados)
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Logs and temporary files
+*.log
+*.tlog
+[Ll]og/
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+.fuse_hidden*
+.Trash-*
+.nfs*
+
+# Dotnet artifacts / tooling
+project.lock.json
+project.fragment.lock.json
+artifacts/
+*.binlog
+
+# NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+
+# Test results / coverage
+[Tt]est[Rr]esult*/
+*.coverage
+coverage*.xml
+coverage*.json
+coverage*.info
+BenchmarkDotNet.Artifacts/
+
+# Temporary files created by editors / tooling
+*.vsix
+*.tmp
+*.tmp_proj
+*.cache
+*.localhistory
+.history
+
+# Database files (local/dev DBs)
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+*.mdf
+*.ldf
+
+# EF migrations user artifacts (keep migrations code tracked — NÃO ignorar Migrations/*.cs)
+# (Se você quiser ignorar snapshots gerados, adicione regras específicas aqui)
+
+# ASP.NET / app settings / secrets (avoid committing secrets)
+appsettings.*.Local.json
+appsettings.Local.json
+secrets.json
+*.usersecrets
+
+# Package managers / node
+node_modules/
+wwwroot/node_modules/
+
+# Coverage / tooling
+*.coveragexml
+
+# Ignore publish outputs
+publish/
+Published/
+*.publishsettings
+*.azurePubxml
+
+# Misc
+*.log
+*.pid

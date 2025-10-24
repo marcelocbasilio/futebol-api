@@ -46,3 +46,18 @@ app.Run();
 404 (Not Found) -------------> recurso não encontrado. 
 500 (Internal Server Error) -> problema no servidor.
 ```
+## Add Package
+
+```shell
+dotnet add package Microsoft.EntityFrameworkCore --version 7.0.0
+dotnet add package Microsoft.EntityFrameworkCore.Tools --version 7.0.0
+dotnet add package Microsoft.EntityFrameworkCore.sqlite --version 7.0.0
+
+dotnet tool install --global dotnet-ef --version 7.0.0
+export PATH=$PATH:$HOME/.dotnet/tools
+
+dotnet ef migrations add InitialCreate
+dotnet ef database update
+```
+
+
